@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laplace-immo"
+version = "1.0.0"
+description = "Environnement Python du notebook de création et d’analyse de la base DataImmo"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas==2.2.3",
+    "matplotlib==3.10.8",
+    "openpyxl==3.1.5",
+    "ipython",
+    "ipykernel",
+    "jupyterlab",
+]
+
+[tool.setuptools]
+py-modules = []
+
+# SQLite, sqlite3, csv, pathlib et les autres modules standard sont fournis
+# par Python ; ils ne s'installent pas séparément avec pip.
+# Les trois versions figées ont servi aux calculs vérifiés. JupyterLab,
+# IPython et ipykernel n'étaient pas installés dans cet environnement de test.
